@@ -1,4 +1,4 @@
-# আয় ব্যয় (AAY BYAY)
+# Jomivo
 
 Offline-first personal finance manager for Android and iOS. Bengali first, English second. Flutter, Riverpod, Drift (SQLite), fl_chart, go_router.
 
@@ -30,7 +30,7 @@ tool/        icon artwork and make_icons.py
 
 Optional for the user, and off until a client id is supplied. It identifies the user on the phone; nothing is uploaded.
 
-1. In Google Cloud, configure the OAuth consent screen, then create an **Android** client (package `com.aaybyay.aay_byay` plus the SHA-1 of every signing key in use) and a **Web application** client.
+1. In Google Cloud, configure the OAuth consent screen, then create an **Android** client (package `com.jomivo.app` plus the SHA-1 of every signing key in use) and a **Web application** client.
 2. Build with the web client id: `flutter build apk --release --dart-define=GOOGLE_SERVER_CLIENT_ID=....apps.googleusercontent.com`.
 3. iOS also needs an iOS client id and its URL scheme in `Info.plist`.
 

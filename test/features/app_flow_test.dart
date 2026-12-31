@@ -1,4 +1,4 @@
-import 'package:aay_byay/domain/entities.dart';
+import 'package:jomivo/domain/entities.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 

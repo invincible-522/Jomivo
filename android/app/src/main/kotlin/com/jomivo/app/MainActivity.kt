@@ -1,4 +1,4 @@
-package com.aaybyay.aay_byay
+package com.jomivo.app
 
 import io.flutter.embedding.android.FlutterActivity
 

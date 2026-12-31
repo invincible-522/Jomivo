@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:share_plus/share_plus.dart';
 
+import '../../app/app_config.dart';
 import '../../app/settings.dart';
 import '../../app/providers.dart';
 import '../../core/l10n/strings.dart';
@@ -118,8 +119,7 @@ class _ExportButtonState extends ConsumerState<_ExportButton> {
         categoryName: s.categoryName,
         accountName: s.accountName,
       );
-      final name =
-          'aay-byay_${iso(r.period.start)}_${iso(r.period.lastDay)}.csv';
+      final name = 'jomivo_${iso(r.period.start)}_${iso(r.period.lastDay)}.csv';
       final institution = ref.read(settingsProvider).institution;
       await SharePlus.instance.share(
         ShareParams(
@@ -128,7 +128,7 @@ class _ExportButtonState extends ConsumerState<_ExportButton> {
           ],
           fileNameOverrides: [name],
           subject:
-              '${institution.isEmpty ? s.appName : institution} – ${f.period(r.period)}',
+              '${institution.isEmpty ? AppConfig.appName : institution} – ${f.period(r.period)}',
           sharePositionOrigin: origin,
         ),
       );

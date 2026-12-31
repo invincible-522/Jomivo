@@ -16,7 +16,6 @@ class Strings {
 
   String get tagline =>
       _('হিসেব রাখুন, থাকুন পরিকল্পনায়।', 'Keep account. Stay on plan.');
-  String get appName => _('আয় ব্যয়', 'AAY BYAY');
 
   // Navigation
   String get home => _('হোম', 'Home');

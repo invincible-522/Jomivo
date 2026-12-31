@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../app/app_config.dart';
 import '../../app/providers.dart';
 import '../../app/router.dart';
 import '../../app/settings.dart';
@@ -101,7 +102,7 @@ class _TopBar extends ConsumerWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(s.appName, style: context.texts.titleMedium),
+              Text(AppConfig.appName, style: context.texts.titleMedium),
               const InstitutionName(),
             ],
           ),

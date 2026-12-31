@@ -1,9 +1,9 @@
-import 'package:aay_byay/app/app.dart';
-import 'package:aay_byay/app/providers.dart';
-import 'package:aay_byay/app/settings.dart';
-import 'package:aay_byay/app/sign_in.dart';
-import 'package:aay_byay/data/db/database.dart';
-import 'package:aay_byay/data/repositories/ledger_repository.dart';
+import 'package:jomivo/app/app.dart';
+import 'package:jomivo/app/providers.dart';
+import 'package:jomivo/app/settings.dart';
+import 'package:jomivo/app/sign_in.dart';
+import 'package:jomivo/data/db/database.dart';
+import 'package:jomivo/data/repositories/ledger_repository.dart';
 import 'package:drift/drift.dart' show DatabaseConnection;
 import 'package:drift/native.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -53,7 +53,7 @@ Future<LedgerRepository> pumpApp(
         if (signIn != null) signInServiceProvider.overrideWithValue(signIn),
         clockProvider.overrideWithValue(() => now),
       ],
-      child: const AayByayApp(),
+      child: const JomivoApp(),
     ),
   );
   await tester.pumpAndSettle();

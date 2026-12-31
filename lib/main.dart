@@ -15,7 +15,7 @@ Future<void> main() async {
   runApp(
     ProviderScope(
       overrides: [preferencesProvider.overrideWithValue(prefs)],
-      child: const AayByayApp(),
+      child: const JomivoApp(),
     ),
   );
 }

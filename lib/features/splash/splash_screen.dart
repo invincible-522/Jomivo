@@ -84,15 +84,8 @@ class _SplashScreenState extends ConsumerState<SplashScreen>
                             const AppLogo(size: 104),
                             const SizedBox(height: Gap.xl),
                             Text(
-                              AppConfig.appNameBn,
+                              AppConfig.appName,
                               style: context.texts.displaySmall,
-                            ),
-                            Text(
-                              AppConfig.appNameEn,
-                              style: context.texts.labelMedium!.copyWith(
-                                color: p.accent,
-                                letterSpacing: 4,
-                              ),
                             ),
                             const SizedBox(height: Gap.md),
                             Text(

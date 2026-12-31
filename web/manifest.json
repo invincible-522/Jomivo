@@ -1,11 +1,11 @@
 {
-    "name": "আয় ব্যয়",
-    "short_name": "আয় ব্যয়",
+    "name": "Jomivo",
+    "short_name": "Jomivo",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#080D0C",
     "theme_color": "#080D0C",
-    "description": "আয় ব্যয়",
+    "description": "Jomivo",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

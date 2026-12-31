@@ -1,12 +1,12 @@
-import 'package:aay_byay/data/db/database.dart';
-import 'package:aay_byay/data/repositories/debt_repository.dart';
-import 'package:aay_byay/data/repositories/goal_repository.dart';
-import 'package:aay_byay/data/repositories/ledger_repository.dart';
-import 'package:aay_byay/domain/debt.dart';
-import 'package:aay_byay/domain/entities.dart';
-import 'package:aay_byay/domain/goal.dart';
-import 'package:aay_byay/domain/ledger.dart';
-import 'package:aay_byay/domain/validation.dart';
+import 'package:jomivo/data/db/database.dart';
+import 'package:jomivo/data/repositories/debt_repository.dart';
+import 'package:jomivo/data/repositories/goal_repository.dart';
+import 'package:jomivo/data/repositories/ledger_repository.dart';
+import 'package:jomivo/domain/debt.dart';
+import 'package:jomivo/domain/entities.dart';
+import 'package:jomivo/domain/goal.dart';
+import 'package:jomivo/domain/ledger.dart';
+import 'package:jomivo/domain/validation.dart';
 import 'package:drift/native.dart';
 import 'package:flutter_test/flutter_test.dart';
 

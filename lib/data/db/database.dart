@@ -174,7 +174,7 @@ class AppDatabase extends _$AppDatabase {
   AppDatabase.open()
     : super(
         driftDatabase(
-          name: 'aay_byay',
+          name: 'jomivo',
           web: DriftWebOptions(
             sqlite3Wasm: Uri.parse('sqlite3.wasm'),
             driftWorker: Uri.parse('drift_worker.js'),

@@ -1,4 +1,4 @@
-import 'package:aay_byay/app/sign_in.dart';
+import 'package:jomivo/app/sign_in.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 

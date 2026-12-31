@@ -1,10 +1,10 @@
-import 'package:aay_byay/domain/budget.dart';
-import 'package:aay_byay/domain/csv.dart';
-import 'package:aay_byay/domain/entities.dart';
-import 'package:aay_byay/domain/ledger.dart';
-import 'package:aay_byay/domain/period.dart';
-import 'package:aay_byay/domain/report.dart';
-import 'package:aay_byay/domain/validation.dart';
+import 'package:jomivo/domain/budget.dart';
+import 'package:jomivo/domain/csv.dart';
+import 'package:jomivo/domain/entities.dart';
+import 'package:jomivo/domain/ledger.dart';
+import 'package:jomivo/domain/period.dart';
+import 'package:jomivo/domain/report.dart';
+import 'package:jomivo/domain/validation.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 const cash = Account(

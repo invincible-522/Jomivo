@@ -1,7 +1,7 @@
-name: aay_byay
-description: "আয় ব্যয় — offline-first personal finance manager in Bengali and English."
+name: jomivo
+description: "Jomivo — offline-first personal finance manager in Bengali and English."
 publish_to: 'none'
-version: 0.3.1+4
+version: 0.4.0+5
 
 environment:
   sdk: ^3.14.4

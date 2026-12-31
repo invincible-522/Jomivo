@@ -1,5 +1,5 @@
-import 'package:aay_byay/core/format/formatter.dart';
-import 'package:aay_byay/domain/money.dart';
+import 'package:jomivo/core/format/formatter.dart';
+import 'package:jomivo/domain/money.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {

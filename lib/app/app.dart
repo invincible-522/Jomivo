@@ -8,8 +8,8 @@ import 'app_config.dart';
 import 'router.dart';
 import 'settings.dart';
 
-class AayByayApp extends ConsumerWidget {
-  const AayByayApp({super.key});
+class JomivoApp extends ConsumerWidget {
+  const JomivoApp({super.key});
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -17,7 +17,7 @@ class AayByayApp extends ConsumerWidget {
       settingsProvider.select((s) => (s.bengali, s.bengaliDigits)),
     );
     return MaterialApp.router(
-      title: bn ? AppConfig.appNameBn : AppConfig.appNameEn,
+      title: AppConfig.appName,
       debugShowCheckedModeBanner: false,
       theme: buildDarkTheme(),
       locale: Locale(bn ? 'bn' : 'en'),

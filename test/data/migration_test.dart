@@ -1,8 +1,8 @@
-import 'package:aay_byay/data/db/database.dart';
-import 'package:aay_byay/data/repositories/debt_repository.dart';
-import 'package:aay_byay/data/repositories/ledger_repository.dart';
-import 'package:aay_byay/domain/debt.dart';
-import 'package:aay_byay/domain/entities.dart';
+import 'package:jomivo/data/db/database.dart';
+import 'package:jomivo/data/repositories/debt_repository.dart';
+import 'package:jomivo/data/repositories/ledger_repository.dart';
+import 'package:jomivo/domain/debt.dart';
+import 'package:jomivo/domain/entities.dart';
 import 'package:drift_dev/api/migrations_native.dart';
 import 'package:flutter_test/flutter_test.dart';
 
