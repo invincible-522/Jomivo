@@ -28,11 +28,9 @@ tool/        icon artwork and make_icons.py
 
 ## Google sign-in
 
-Optional for the user, and off until a client id is supplied. It identifies the user on the phone; nothing is uploaded.
+Optional for the user. It identifies the user on the phone; nothing is uploaded.
 
-1. In Google Cloud, configure the OAuth consent screen, then create an **Android** client (package `com.jomivo.app` plus the SHA-1 of every signing key in use) and a **Web application** client.
-2. Build with the web client id: `flutter build apk --release --dart-define=GOOGLE_SERVER_CLIENT_ID=....apps.googleusercontent.com`.
-3. iOS also needs an iOS client id and its URL scheme in `Info.plist`.
+The Google Cloud project has an **Android** client (package `com.jomivo.app` plus the SHA-1 of the release key) and a **Web application** client, whose id is in `lib/app/app_config.dart`. Builds signed with another key, such as `flutter run` with a debug key or an app re-signed by Google Play, need an extra Android client with that key's SHA-1. To use another project, pass `--dart-define=GOOGLE_SERVER_CLIENT_ID=...`. iOS also needs an iOS client id and its URL scheme in `Info.plist`.
 
 ## Rules the code keeps
 
@@ -63,7 +61,7 @@ Optional for the user, and off until a client id is supplied. It identifies the 
 | Phase | State |
 |---|---|
 | 1 Design system, structure | Done |
-| 2 Splash, first-run setup | Done. Google sign-in is built and needs a client id |
+| 2 Splash, first-run setup | Done. Google sign-in on Android; iOS needs its own client id |
 | 3 Dashboard | Done |
 | 4 Transactions: add, edit, delete, search, filter, details | Done |
 | 5 Reports, CSV export | Done. PDF and Excel to come |

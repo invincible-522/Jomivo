@@ -54,10 +54,10 @@ void main() {
     expect(find.text(button), findsOneWidget);
   });
 
-  testWidgets('a build without a client id, or a cancel, says so', (
+  testWidgets('where sign-in is unavailable, the button says so', (
     tester,
   ) async {
-    await pumpApp(tester); // the real service, no client id
+    await pumpApp(tester, signIn: FakeSignIn(available: false));
     await tester.tap(find.text(button));
     await tester.settle();
     expect(find.textContaining('এখনো চালু হয়নি'), findsOneWidget);
